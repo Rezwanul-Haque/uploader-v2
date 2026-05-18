@@ -1,0 +1,37 @@
+# Binaries
+bin/
+server
+/scaffold
+
+# Environment
+.env
+*.env.local
+
+# Go
+vendor/
+*.test
+*.out
+coverage.html
+coverage.out
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+*.log
+
+# DB
+data.db
+
+# Docs
+docs/superpowers
+
+# app
+main

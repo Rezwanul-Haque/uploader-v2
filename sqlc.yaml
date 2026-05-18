@@ -1,0 +1,13 @@
+version: "2"
+sql:
+  - engine: "sqlite"
+    queries: "app/infra/database/queries/"
+    schema: "app/infra/database/migrations/"
+    gen:
+      go:
+        package: "generated"
+        out: "app/infra/database/generated"
+        sql_package: "database/sql"
+        emit_interface: true
+        rename:
+          media_metadatum: MediaMetadata
